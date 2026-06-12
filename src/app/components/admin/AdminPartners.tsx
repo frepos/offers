@@ -139,7 +139,7 @@ export function AdminPartners() {
           style={{ fontFamily: "Inter, sans-serif", fontWeight: 500 }}
         >
           <Plus size={15} />
-          Add Partner
+          افــزودن همکــار
         </button>
       </div>
 
@@ -257,13 +257,13 @@ export function AdminPartners() {
             className="relative bg-card border border-border rounded-xl shadow-2xl w-full max-w-md p-6 space-y-4"
             onClick={(e) => e.stopPropagation()}
           >
-            <h2 style={{ fontFamily: "Lora, serif", fontWeight: 600, fontSize: 20 }}>Add Partner</h2>
+            <h2 style={{ fontFamily: "Lora, serif", fontWeight: 600, fontSize: 20 }}>مشخصات فروشنــده</h2>
             {[
-              { label: "Partner name", key: "name", placeholder: "e.g. TechChain" },
-              { label: "Category", key: "category", placeholder: "e.g. Technology" },
-              { label: "Contact name", key: "contactName", placeholder: "Full name" },
-              { label: "Contact email", key: "contactEmail", placeholder: "email@partner.com" },
-              { label: "Member discount", key: "discount", placeholder: "e.g. Up to 30%" },
+              { label: "نــام شــرکــت", key: "name", placeholder: " نام حقوقی" },
+              { label: "Category", key: "حوزه فعالیت", placeholder: "مالی، سلامت، شتابدهنده شغلی، تخفیفات" },
+              { label: "نام نمایــنده", key: "contactName", placeholder: "نام و نام خانوادگی" },
+              { label: "مشخصات تمــاس", key: "contactEmail", placeholder: " تلفن همراه" },
+              { label: "میزان تخفیــف", key: "discount", placeholder: "تا سقف 30درصد" },
             ].map((field) => (
               <div key={field.key}>
                 <label className="block text-xs text-muted-foreground mb-1" style={{ fontFamily: "DM Mono, monospace" }}>
