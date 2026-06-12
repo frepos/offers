@@ -260,7 +260,7 @@ export function AdminPartners() {
             <h2 style={{ fontFamily: "Lora, serif", fontWeight: 600, fontSize: 20 }}>مشخصات فروشنــده</h2>
             {[
               { label: "نــام شــرکــت", key: "name", placeholder: " نام حقوقی" },
-              { label: "Category", key: "حوزه فعالیت", placeholder: "مالی، سلامت، شتابدهنده شغلی، تخفیفات" },
+              { label: "حوزه فعالیت", key: "Category", placeholder: "مالی، سلامت، شتابدهنده شغلی، تخفیفات" },
               { label: "نام نمایــنده", key: "contactName", placeholder: "نام و نام خانوادگی" },
               { label: "مشخصات تمــاس", key: "contactEmail", placeholder: " تلفن همراه" },
               { label: "میزان تخفیــف", key: "discount", placeholder: "تا سقف 30درصد" },
