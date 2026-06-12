@@ -137,7 +137,7 @@ export function OffersPage() {
             آفــر‌های موجــود
           </h1>
           <p className="text-sm text-muted-foreground mt-1" style={{ fontFamily: "Inter, sans-serif" }}>
-            {allOffers.length} exclusive deals for members — updated weekly
+            {allOffers.length} آفــرهای موجود در این هفتــه
           </p>
         </div>
         <div className="flex items-center gap-2 text-sm text-muted-foreground">

@@ -43,10 +43,10 @@ const recentOffers = [
 ];
 
 const stats = [
-  { label: "Active Benefits", value: "14", icon: Tag, color: "text-primary" },
-  { label: "Total Saved", value: "540.000.000", icon: TrendingDown, color: "text-accent" },
-  { label: "Offers Claimed", value: "8", icon: CheckCircle, color: "text-primary" },
-  { label: "Expiring Soon", value: "3", icon: Clock, color: "text-accent" },
+  { label: "آفـرهای فعــال", value: "14", icon: Tag, color: "text-primary" },
+  { label: "تخفیف تا بحال", value: "54.000.000", icon: TrendingDown, color: "text-accent" },
+  { label: "آفــرهای گرفته شده", value: "8", icon: CheckCircle, color: "text-primary" },
+  { label: "در حال انقضاء", value: "3", icon: Clock, color: "text-accent" },
 ];
 
 interface DashboardProps {
@@ -118,14 +118,14 @@ export function Dashboard({ onNavigate }: DashboardProps) {
       <div>
         <div className="flex items-center justify-between mb-4">
           <h2 style={{ fontFamily: "Lora, serif", fontWeight: 600, fontSize: 20 }}>
-            Featured Laptop Offers
+            آفــرهای لپ تــاپ مــوجــود
           </h2>
           <button
             onClick={() => onNavigate("offers")}
             className="text-sm text-accent hover:underline flex items-center gap-1"
             style={{ fontFamily: "Inter, sans-serif" }}
           >
-            View all <ArrowRight size={14} />
+            مشاهده همه <ArrowRight size={14} />
           </button>
         </div>
 

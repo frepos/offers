@@ -103,7 +103,7 @@ export function MyBenefits() {
             {activeBenefits.length}
           </p>
           <p className="text-xs text-muted-foreground mt-1" style={{ fontFamily: "Inter, sans-serif" }}>
-            Active
+            فعــال
           </p>
         </div>
         <div className="bg-card border border-border rounded-xl p-4 text-center">
@@ -111,7 +111,7 @@ export function MyBenefits() {
             {benefits.filter((b) => b.status === "expiring").length}
           </p>
           <p className="text-xs text-muted-foreground mt-1" style={{ fontFamily: "Inter, sans-serif" }}>
-            Expiring
+            در حال پایان
           </p>
         </div>
         <div className="bg-card border border-border rounded-xl p-4 text-center">
@@ -119,7 +119,7 @@ export function MyBenefits() {
             {expiredBenefits.length}
           </p>
           <p className="text-xs text-muted-foreground mt-1" style={{ fontFamily: "Inter, sans-serif" }}>
-            Expired
+            منقضی شده
           </p>
         </div>
       </div>

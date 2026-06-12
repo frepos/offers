@@ -82,19 +82,19 @@ export function CommunityPage() {
       <div className="bg-card border border-border rounded-xl p-4">
         <textarea
           rows={3}
-          placeholder="Share a tip or ask a question about member benefits…"
+          placeholder="دیــدگــاه خــود را بیــان کنیـــد"
           className="w-full bg-transparent text-sm resize-none focus:outline-none text-foreground placeholder:text-muted-foreground"
           style={{ fontFamily: "Inter, sans-serif" }}
         />
         <div className="flex items-center justify-between pt-3 border-t border-border mt-2">
           <span className="text-xs text-muted-foreground" style={{ fontFamily: "DM Mono, monospace" }}>
-            POSTING AS MARIA J.
+            نظر من
           </span>
           <button
             className="px-4 py-1.5 bg-primary text-primary-foreground rounded-lg text-sm hover:bg-primary/90 transition-colors"
             style={{ fontFamily: "Inter, sans-serif", fontWeight: 500 }}
           >
-            Post
+            ارسال
           </button>
         </div>
       </div>
